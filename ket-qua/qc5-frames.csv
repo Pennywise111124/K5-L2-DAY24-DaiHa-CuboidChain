@@ -1,0 +1,5 @@
+lat,frame,finding_id,trang_thai,class,dist_m,ma_loi,muc,rule_id,bang_chung,nguoi_kiem,nguoi_phan_xu,ghi_chu
+L1,s04f43,F-01,da_xac_minh,Cyclist,~12,E5,nang,R-DAIHA-02,"cam01, cam03: người đi xe máy cạnh xe đỏ #5568, không có hộp",AI,, 
+L2,s04f50,F-02,da_xac_minh,Cyclist,~18,E5,nang,R-DAIHA-02,"cam01, cam03: người đi xe máy giữa làn phía trước, không có hộp",AI,,
+L3,s01f15,F-03,da_xac_minh,Bus,~28,E5,nang,R-DAIHA-02,"cam01, cam03: xe buýt trắng phía trước, không có hộp",AI,,
+L4,s03f27,F-04,da_xac_minh,Bus,~30,E5,nang,R-DAIHA-02,"cam01, cam03: xe buýt đỏ làn phải, không có hộp; khoảng cách ước trên camera, cần đo LiDAR",AI,,dải 30 m: nếu > 30 m thì mức chính
