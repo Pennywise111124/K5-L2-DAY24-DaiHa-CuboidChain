@@ -1,0 +1,5 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L3,s03f08,5626,Car,HUYEN+AI,AI,2,E4,chinh,khong,PL,"AI K1 r2: vẫn là người đi xe máy gán Car, hộp lệch; cần sửa tay",co
+2,L3,s05f37,5669,Car,HUYEN+AI,AI,2,E4,chinh,khong,PL,AI K1 r2: xe công trình vàng vẫn gán Car,co
+2,L4,s02f37,5698,Car,HUYEN+AI,AI,2,E4,chinh,khong,PL,AI K1 r2: hai người đi bộ vẫn chung một hộp Car lệch,khong
+2,L4,s02f37,,Pedestrian,HUYEN+AI,AI,2,E5,nang,khong,PL,AI K1 r2: người đi bộ thứ hai cạnh #5698 vẫn chưa có hộp,khong

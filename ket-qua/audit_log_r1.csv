@@ -1,0 +1,34 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L2,s02f25,5467,Car,HUYEN,AI,2,E6,chinh,co,PL,"AI K1 cam06: cây trong công viên, không có xe"
+1,L2,s03f54,5488,Cyclist,HUYEN,AI,2,E6,chinh,co,PL,"AI K1 cam08: bãi cỏ, không có người đi xe đạp"
+1,L2,s03f54,5491,Cyclist,HUYEN,AI,2,E6,chinh,co,PL,"AI K1 cam07: cột biển báo, không có người đi xe đạp"
+1,L2,s03f54,5495,Cyclist,HUYEN,AI,2,E6,chinh,co,PL,"AI K1 cam08: cột biển báo, không có người đi xe đạp"
+1,L2,s05f29,5507,Car,HUYEN,AI,2,E6,chinh,co,PL,"AI K1 cam06: bụi cây, không có xe"
+1,L2,s05f29,5513,Car,HUYEN,AI,2,E6,chinh,co,PL,"AI K1 cam05: bụi cây cách 9 m, không có xe"
+1,L2,s05f29,5518,Car,HUYEN,AI,2,E6,chinh,co,PL,"AI K1 cam06: bụi cây, không có xe"
+1,L2,s05f29,5519,Car,HUYEN,AI,2,E6,chinh,co,PL,"AI K1 cam05: bụi cây và thân cây, không có xe"
+1,L2,s01f12,5456,Car,HUYEN,AI,2,E6,chinh,co,PL,"AI K1 cam08: hàng rào cây, không có xe"
+1,L2,s02f25,5466,Car,HUYEN,AI,2,E6,chinh,co,PL,"AI K1 cam01: xe đạp công cộng đỗ ở nhà chờ, không phải Car"
+1,L2,s02f25,5470,Car,HUYEN,AI,2,E6,chinh,co,PL,"AI K1 cam01: bụi cây và cột biển, không có xe"
+1,L2,s02f25,5471,Cyclist,HUYEN,AI,2,E6,chinh,co,PL,AI K1 cam05: bụi cây sau lan can
+1,L2,s02f25,5472,Cyclist,HUYEN,AI,2,E6,chinh,co,PL,"AI K1 cam05: lan can trước xe đỗ, không có người đi xe đạp"
+1,L2,s02f55,5480,Pedestrian,HUYEN,AI,2,E6,chinh,co,PL,AI K1 cam08: bồn hoa
+1,L2,s02f55,5481,Cyclist,HUYEN,AI,2,E6,chinh,co,PL,AI K1 cam08: bồn hoa và cây
+1,L2,s02f55,5482,Car,HUYEN,AI,2,E6,chinh,co,PL,"AI K1 cam01: vườn đá, không có xe"
+1,L2,s03f54,5492,Car,HUYEN,AI,2,E6,chinh,co,PL,AI K1 cam06: hàng rào cây
+1,L2,s03f54,5494,Car,HUYEN,AI,2,E6,chinh,co,PL,AI K1 cam09: hàng rào cây
+1,L2,s03f54,5496,Car,HUYEN,AI,2,E6,chinh,co,PL,AI K1 cam08: bãi cỏ sau lan can
+1,L2,s04f50,5503,Car,HUYEN,AI,2,E6,chinh,co,PL,AI K1 cam07: tường rào xanh
+1,L2,s05f29,5504,Car,HUYEN,AI,2,E6,chinh,co,PL,AI K1 cam05: bụi cây
+1,L2,s05f29,5511,Car,HUYEN,AI,2,E6,chinh,co,PL,AI K1 cam05: bụi cây
+1,L2,s05f29,5515,Car,HUYEN,AI,2,E6,chinh,co,PL,AI K1 cam06: bụi cây cách 6 m
+1,L3,s03f08,5612,Car,HUYEN+AI,AI,2,E1,nang,co,T,AI K1 cam06: lượt T xoay ngược hộp đang đúng (thấy đèn hậu)
+1,L3,s03f08,5614,Car,HUYEN+AI,AI,2,E1,nang,co,PL,"AI K1 cam09: ngược đầu từ pre-label, thấy đèn pha"
+1,L3,s03f08,5626,Car,HUYEN+AI,AI,2,E4,chinh,khong,PL,"AI K1 cam07: người đi xe máy bị gán Car, hộp lệch khỏi người; cụm điểm lẫn tường, cần sửa tay"
+1,L3,s05f37,5669,Car,HUYEN+AI,AI,2,E4,chinh,khong,PL,AI K1 cam05: xe công trình vàng sau cây là Truck; chưa đủ điểm để chỉnh kích thước
+1,L4,s02f37,5698,Car,HUYEN+AI,AI,2,E4,chinh,khong,PL,AI K1 cam07: hai người đi bộ bị gán một hộp Car đặt lệch lên gốc cây; cần sửa tay
+1,L4,s02f37,,Pedestrian,HUYEN+AI,AI,2,E5,nang,khong,PL,"AI K1 cam07: thiếu hộp cho người đi bộ thứ hai cạnh #5698, cách ~16 m"
+1,L1,s02f52,5551,Pedestrian,HUYEN+AI,AI,3,E6,chinh,co,PL,"AI K2 cam06: Pedestrian sau hàng rào công viên, camera không thấy người"
+1,L1,s02f52,5552,Pedestrian,HUYEN+AI,AI,3,E6,chinh,co,PL,"AI K2 cam07: Pedestrian giữa cây công viên, camera không thấy người"
+1,L2,s01f12,5454,Car,HUYEN,AI,3,E6,chinh,co,PL,"AI K2 cam09: hộp Car ở mép đường trống, không có xe"
+1,L2,s02f55,5483,Cyclist,HUYEN,AI,3,E6,nhe,khong,PL,"AI K2 cam06: xe đạp công cộng đỗ không người lái; guideline chưa quy định, chờ phân xử"
